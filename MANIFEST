@@ -1,0 +1,9 @@
+bin/kavel
+Changes
+lib/WebService/Kavel.pm
+LICENSE
+Makefile.PL
+MANIFEST
+README.md
+t/00-load.t
+t/01-mcp-and-lrc.t
